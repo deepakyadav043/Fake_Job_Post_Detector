@@ -48,7 +48,8 @@
   .label-line{display:flex;justify-content:space-between;align-items:baseline}
   .hint{font-weight:400;color:var(--muted)}.count{font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
   input[type=text],textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:14px;padding:12px 15px;transition:border-color .15s,box-shadow .15s}
-  select option{color:#111}
+  select option{background:#fff;color:#1a1535}
+  :root[data-theme="dark"] select option{background:#17152a;color:#f2f1ff}
   input[type=text]:focus,textarea:focus,select:focus{outline:0;border-color:var(--g1);box-shadow:0 0 0 4px color-mix(in srgb,var(--g1) 25%,transparent)}
   textarea{resize:vertical;min-height:100px}
   input.invalid,textarea.invalid{border-color:var(--bad)}
